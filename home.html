@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mavya Portfolio</title>
+  <!-- Bootstrap -->
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"> 
+
+<link rel="stylesheet" href="home.css">
+
+  <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link
+href="https://unpkg.com/aos@2.3.4/dist/aos.css"
+rel="stylesheet">
+
+</head>
+
+<body>
+<video autoplay muted loop playsinline id="bg-video">
+    <source src="assets/background.mp4" type="video/mp4">
+</video>
+
+
+<div class="overlay"></div>
+
+<nav class="navbar">
+    <div class="logo">MAVYA</div>
+
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="assets/resume.pdf" class="resume-btn" download>Resume</a>
+</nav>
+
+
+
+
+<section class="hero" id="home">
+
+<div class="left">
+
+<div class="tag">
+👋 Hello, I'm
+</div>
+
+<h1>
+Mavya M N
+</h1>
+
+<h2 id="typing"></h2>
+
+<p>
+Java Full Stack Developer passionate about building secure, scalable and modern web applications using Java, Spring Boot and MySQL.
+</p>
+
+<div class="buttons">
+
+<a href="assets/resume.pdf" class="btn1">
+Download Resume
+</a>
+
+<a href="#contact" class="btn2">
+Hire Me
+</a>
+
+</div>
+
+<div class="social">
+
+<a href="https://github.com/mavya2526" target="_blank">
+<i class="fab fa-github"></i>
+</a>
+
+<a href="https://linkedin.com/in/mavyamn" target="_blank">
+<i class="fab fa-linkedin"></i>
+</a>
+
+<a href="#">
+<i class="fas fa-envelope"></i>
+</a>
+
+<a href="#">
+<i class="fab fa-instagram"></i>
+</a>
+
+</div>
+
+</div>
+
+
+</section>
+ 
+
+<section id="about" class="about">
+
+    <div class="about-container">
+
+        <div class="about-left">
+            <img src="assets/profile.jpeg" alt="Mavya">
+        </div>
+
+        <div class="about-right">
+
+            <h2>About Me</h2>
+
+            <p>
+                Hi, I'm <strong>Mavya M N</strong>, a passionate Java Full Stack
+                Developer with a strong interest in building secure, scalable,
+                and user-friendly web applications.
+
+                I have completed my Bachelor's in Computer Applications (BCA)
+                and specialize in Java, Spring Boot, Spring Security, MySQL,
+                HTML, CSS and JavaScript.
+
+                I enjoy solving real-world problems through clean code and
+                continuously improving my development skills. My goal is to
+                become a software engineer in a product-based company and build
+                impactful applications.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+<section id="education" class="education">
+
+    <h2 class="section-title">Education</h2>
+
+    <div class="education-card">
+
+        <h3>🎓 Bachelor of Computer Applications (BCA)</h3>
+
+        <h4>Sree Siddaganga College for Arts, Science & Commerce for Women</h4>
+
+        <span>2022 - 2025</span>
+
+        <p>
+            Completed Bachelor's degree in Computer Applications with a strong
+            foundation in Programming, Database Management, Web Development,
+            Java and Software Engineering.
+
+            
+        </p>
+<h5>8.1</h5>
+    </div>
+
+</section>
+
+<section id="experience" class="experience">
+
+    <h2 class="section-title">Experience</h2>
+
+    <div class="experience-card">
+
+        <h3>Frontend Developer Intern</h3>
+
+        <h4>Springcell Technology</h4>
+
+        <span>Internship</span>
+
+        <p>
+            Developed a Department Library Automation System using HTML, CSS,
+            JavaScript and PHP. Worked on responsive web design, user interface
+            development and collaborated with the team to improve the overall
+            user experience.
+        </p>
+
+    </div>
+
+</section>
+
+<section id="courses" class="courses">
+
+    <h2 class="section-title">Courses</h2>
+
+    <div class="courses-container">
+
+        <div class="course-card">
+            <h3>Java Full Stack Development</h3>
+            <p>
+                Java, Spring Boot, Spring Security, Hibernate,
+                REST APIs, MySQL, HTML, CSS, JavaScript
+            </p>
+        </div>
+
+        <div class="course-card">
+            <h3>Front End Development</h3>
+            <p>
+                HTML5, CSS3, JavaScript, Responsive Web Design
+            </p>
+        </div>
+
+        <div class="course-card">
+            <h3>Communication Skills</h3>
+            <p>
+                Professional communication, teamwork,
+                interview preparation and workplace skills.
+            </p>
+        </div>
+
+    </div>
+
+<section id="certificates" class="certificates">
+
+    <h2 class="section-title">Certificates</h2>
+
+    <div class="certificate-container">
+
+        <!-- Java -->
+        <div class="certificate-card" onclick="openCertificate('assets/java-full-stack.jpeg')">
+            <i class="fas fa-award"></i>
+            <h3>Java Full Stack Development</h3>
+            <p>Successfully completed Java Full Stack Development training.</p>
+        </div>
+
+        <!-- Front End -->
+        <div class="certificate-card"
+             onclick="openCertificate('assets/frontend-development.jpeg')">
+
+            <i class="fas fa-laptop-code"></i>
+
+            <h3>Front End Development</h3>
+
+            <p>Great Learning</p>
+
+        </div>
+
+        <!-- Internship -->
+        <div class="certificate-card"
+             onclick="openCertificate('assets/internship-certificate.jpeg')">
+
+            <i class="fas fa-briefcase"></i>
+
+            <h3>Frontend Developer Internship</h3>
+
+            <p>Springcell Technology</p>
+
+        </div>
+
+        <!-- Communication -->
+        <div class="certificate-card"
+            onclick="openCertificate('assets/communication-skills.jpeg')">
+            <i class="fas fa-comments"></i>
+
+            <h3>Communication Skills</h3>
+
+            <p>Magic Bus Foundation</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="languages" class="languages">
+
+    <h2 class="section-title">Languages</h2>
+
+    <div class="language-list">
+
+        <span>English</span>
+        <span>Kannada</span>
+        <span>Hindi</span>
+        <span>Telugu</span>
+         <span>Marathi</span>
+
+    </div>
+
+</section>
+
+<section id="skills" class="skills">
+
+    <h2 class="section-title">My Skills</h2>
+
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <i class="fab fa-java"></i>
+            <h3>Java</h3>
+        </div>
+
+        <div class="skill-card">
+            <i class="fas fa-leaf"></i>
+            <h3>Spring Boot</h3>
+        </div>
+
+        <div class="skill-card">
+            <i class="fas fa-shield-alt"></i>
+            <h3>Spring Security</h3>
+        </div>
+
+        <div class="skill-card">
+            <i class="fas fa-database"></i>
+            <h3>MySQL</h3>
+        </div>
+
+        <div class="skill-card">
+            <i class="fab fa-html5"></i>
+            <h3>HTML5</h3>
+        </div>
+
+        <div class="skill-card">
+            <i class="fab fa-css3-alt"></i>
+            <h3>CSS3</h3>
+        </div>
+
+        <div class="skill-card">
+            <i class="fab fa-js-square"></i>
+            <h3>JavaScript</h3>
+        </div>
+
+        <div class="skill-card">
+            <i class="fab fa-github"></i>
+            <h3>GitHub</h3>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="projects" class="projects">
+
+    <h2 class="section-title">My Projects</h2>
+
+    <div class="projects-container">
+
+        <div class="project-card">
+            <img src="assets/project1.jpg" alt="E-commerce Project">
+
+            <div class="project-content">
+                <h3>Java Full Stack E-Commerce</h3>
+
+                <p>
+                    Built using Java, Spring Boot, Spring Security, MySQL,
+                    HTML, CSS and JavaScript. Features user authentication,
+                    shopping cart and order management.
+                </p>
+
+                <a href="https://github.com/mavya2526" target="_blank" class="project-btn">
+                    GitHub
+                </a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="assets/project2.jpg" alt="Library Project">
+
+            <div class="project-content">
+                <h3>Department Library Automation</h3>
+
+                <p>
+                    A responsive library management website developed during
+                    my internship using HTML, CSS, JavaScript and PHP.
+                </p>
+
+                <a href="https://github.com/mavya2526" target="_blank" class="project-btn">
+                    GitHub
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+</section> 
+
+<section id="contact" class="contact">
+
+    <h2 class="section-title">Contact Me</h2>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+
+            <h3>Let's Connect!</h3>
+
+            <p>
+                I'm currently looking for Java Full Stack Developer opportunities.
+                Feel free to reach out if you'd like to work together or discuss a project.
+            </p>
+
+            <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>mavyamn@gmail.com</span>
+            </div>
+
+            <div class="contact-item">
+                <i class="fab fa-linkedin"></i>
+                <span>linkedin.com/in/mavyamn</span>
+            </div>
+
+            <div class="contact-item">
+                <i class="fab fa-github"></i>
+                <span>github.com/mavya2526</span>
+            </div>
+
+            <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Bangalore, Karnataka, India</span>
+            </div>
+
+        </div>
+
+       <form action="https://formspree.io/f/xaqrwrbd" method="POST" class="contact-form">
+
+        <input type="hidden" name="_subject" value="New Portfolio Contact Message">
+    <input
+        type="text"
+        name="name"
+        placeholder="Your Name"
+        required>
+
+    <input
+        type="email"
+        name="email"
+        placeholder="Your Email"
+        required>
+
+    <textarea
+        name="message"
+        rows="6"
+        placeholder="Your Message"
+        required></textarea>
+
+    <button type="submit">
+        Send Message
+    </button>
+
+</form>
+
+    </div>
+
+</section> 
+
+
+
+<script src="home.js"></script>
+<div class="cursor"></div>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+AOS.init({
+duration:1200,
+once:true
+});
+</script>
+<footer class="footer">
+
+    <h3>MAVYA M N</h3>
+
+    <p>Java Full Stack Developer</p>
+
+    <p>© 2026 All Rights Reserved.</p>
+
+</footer>
+<div id="certificateModal" class="certificate-modal">
+
+    <span class="close-btn" onclick="closeCertificate()">&times;</span>
+
+    <img id="certificateImage">
+
+</div>
+</body>
+
+</html>

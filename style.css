@@ -1,0 +1,248 @@
+/* ==========================
+   GOOGLE FONT
+========================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    width:100%;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    background:radial-gradient(circle at center,#101010,#050505);
+    color:white;
+}
+
+/* ==========================
+   LOADER
+========================== */
+
+.loader{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.loader-card{
+
+    width:720px;
+
+    background:rgba(20,20,20,.75);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:30px;
+
+    padding:70px;
+
+    text-align:center;
+
+    box-shadow:
+    0 0 40px rgba(0,194,255,.15),
+    inset 0 0 20px rgba(255,255,255,.03);
+
+    animation:fadeUp 1.2s ease;
+
+}
+
+/* ==========================
+   LOGO
+========================== */
+
+.loader-card h1{
+
+    font-size:75px;
+
+    color:#00C2FF;
+
+    letter-spacing:12px;
+
+    animation:glow 2s infinite alternate;
+
+}
+
+/* ==========================
+   STATUS
+========================== */
+
+#status{
+
+    margin-top:25px;
+
+    font-size:22px;
+
+    color:#dddddd;
+
+}
+
+/* ==========================
+   PROGRESS BAR
+========================== */
+
+.progress-container{
+
+    width:100%;
+
+    height:12px;
+
+    background:#252525;
+
+    border-radius:50px;
+
+    margin-top:35px;
+
+    overflow:hidden;
+
+}
+
+#progress{
+
+    width:0;
+
+    height:100%;
+
+    border-radius:50px;
+
+    background:linear-gradient(
+        90deg,
+        #00C2FF,
+        #48D7FF,
+        #00C2FF
+    );
+
+    box-shadow:0 0 20px #00C2FF;
+
+}
+
+/* ==========================
+   BUTTON
+========================== */
+
+#enterBtn{
+
+    margin-top:45px;
+
+    padding:18px 45px;
+
+    background:transparent;
+
+    border:2px solid #00C2FF;
+
+    color:white;
+
+    font-size:18px;
+
+    letter-spacing:2px;
+
+    cursor:pointer;
+
+    display:none;
+
+    transition:.4s;
+
+}
+
+#enterBtn:hover{
+
+    background:#00C2FF;
+
+    color:black;
+
+    box-shadow:
+    0 0 20px #00C2FF,
+    0 0 40px #00C2FF;
+
+    transform:translateY(-3px);
+
+}
+
+/* ==========================
+   ANIMATIONS
+========================== */
+
+@keyframes glow{
+
+from{
+
+text-shadow:
+0 0 10px #00C2FF;
+
+}
+
+to{
+
+text-shadow:
+0 0 20px #00C2FF,
+0 0 45px #00C2FF,
+0 0 70px #00C2FF;
+
+}
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:768px){
+
+.loader-card{
+
+width:90%;
+
+padding:40px;
+
+}
+
+.loader-card h1{
+
+font-size:50px;
+
+letter-spacing:6px;
+
+}
+
+#status{
+
+font-size:18px;
+
+}
+
+#enterBtn{
+
+width:100%;
+
+}
+
+}
